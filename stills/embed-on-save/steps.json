@@ -1,0 +1,56 @@
+{
+  "id": "embed-on-save",
+  "title": "Embed on save: the preview moves as you type, the file only on save",
+  "order": 50,
+  "blurb": "Where the generated files come from, and what a save actually changes.",
+  "steps": [
+    {
+      "no": 1,
+      "name": "open-preview",
+      "shows": "One Markdown file, its preview beside it, and an Explorer holding nothing else",
+      "file": "01-open-preview.png"
+    },
+    {
+      "no": 2,
+      "name": "save-with-no-block",
+      "shows": "Saving writes nothing: there is no ipmt block to render",
+      "file": "02-save-with-no-block.png"
+    },
+    {
+      "no": 3,
+      "name": "type-block",
+      "shows": "The banner's own model, typed into a fenced ipmt block",
+      "file": "03-type-block.png"
+    },
+    {
+      "no": 4,
+      "name": "save-renders-svg",
+      "shows": "The save renders the SVG and inserts the marker and image link below the fence",
+      "file": "04-save-renders-svg.png"
+    },
+    {
+      "no": 5,
+      "name": "svg-in-explorer",
+      "shows": "_ipm/answer/100.ipm.svg in the Explorer — the file the marker points at",
+      "file": "05-svg-in-explorer.png"
+    },
+    {
+      "no": 6,
+      "name": "three-panes",
+      "shows": "That SVG opened below the source: fence, preview and file on disk, all on screen",
+      "file": "06-three-panes.png"
+    },
+    {
+      "no": 7,
+      "name": "type-42",
+      "shows": "42 typed into the fence — the preview has it already, the file below does not",
+      "file": "07-type-42.png"
+    },
+    {
+      "no": 8,
+      "name": "save-catches-up",
+      "shows": "The save rewrites the SVG on disk, the marker hash changes with it, and the pane below shows the new diagram",
+      "file": "08-save-catches-up.png"
+    }
+  ]
+}

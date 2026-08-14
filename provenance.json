@@ -1,0 +1,77 @@
+{
+  "renderedAt": "2026-08-14T13:18:01Z",
+  "extension": {
+    "name": "vscode-infinite-pm",
+    "version": "0.4.3",
+    "publisher": "infinite-pm",
+    "repo": {
+      "name": "vscode-infinite-pm",
+      "remote": "https://github.com/infinite-pm/vscode-infinite-pm",
+      "available": true,
+      "commit": "ea03f060e15e400e812c3975bf952d92ed309b29",
+      "short": "ea03f06",
+      "subject": "readme: refresh the demo recordings (assets-dist)",
+      "committed": "2026-08-14T14:55:27+02:00",
+      "branch": "main",
+      "dirty": false,
+      "dirtyFiles": 0
+    },
+    "vsix": {
+      "available": true,
+      "name": "ext.vsix",
+      "bytes": 3048362,
+      "sha256": "1c0ce5fe61e481b76e12a818449339a1a7388510cfd0ccdbc3c77d63ded805fe",
+      "builtAt": "2026-08-14T13:18:00Z",
+      "newestSourceAt": "2026-08-14T11:03:33Z",
+      "buildIsCurrent": true
+    }
+  },
+  "ipmTools": {
+    "name": "ipm-tools",
+    "remote": "https://github.com/infinite-pm/ipm-tools",
+    "available": true,
+    "commit": "c8e88eb8e6094b5fcdd293c0b12d77802f183dde",
+    "short": "c8e88eb",
+    "subject": "test: assert the diagram, not that it is an SVG",
+    "committed": "2026-08-14T12:38:32+02:00",
+    "branch": "main",
+    "dirty": false,
+    "dirtyFiles": 0
+  },
+  "examples": {
+    "name": "ipm-drawio",
+    "available": true,
+    "commit": "f7572915096e3e9e7957b55f411884a246c0f65d",
+    "short": "f7572915",
+    "subject": "wip: note the e2e flake found on re-run, and its fix",
+    "committed": "2026-08-14T13:38:39+02:00",
+    "branch": "extract-continue",
+    "dirty": false,
+    "dirtyFiles": 0
+  },
+  "harness": {
+    "name": "vscode-infinite-pm-dev",
+    "available": true,
+    "commit": "2d0055ad24e14203889484854ffb70e6b40f597b",
+    "short": "2d0055a",
+    "subject": "demo: end ipmt-preview by deleting the edge the graph implies",
+    "committed": "2026-08-14T15:17:51+02:00",
+    "branch": "main",
+    "dirty": false,
+    "dirtyFiles": 0
+  },
+  "vscode": "1.133.0",
+  "ipmRpc": {
+    "version": "ipm-rpc v0.4.2-0.20260813084034-46d97abb9c2f",
+    "source": "bundled in the vsix"
+  },
+  "scenes": [
+    "diagnostics",
+    "embed-on-save",
+    "include-refresh",
+    "ipmt-buttons",
+    "ipmt-preview",
+    "md-live-refresh",
+    "new-doc"
+  ]
+}

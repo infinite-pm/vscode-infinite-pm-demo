@@ -1,0 +1,38 @@
+{
+  "id": "ipmt-buttons",
+  "title": "The .ipmt title-bar buttons: preview in place, back to source, and side by side",
+  "order": 10,
+  "blurb": "Two buttons, and the round trip between source and diagram.",
+  "steps": [
+    {
+      "no": 1,
+      "name": "buttons",
+      "shows": "A .ipmt file carries two preview buttons in its title bar",
+      "file": "01-buttons.png"
+    },
+    {
+      "no": 2,
+      "name": "open-in-place",
+      "shows": "The diagram replaces the source view, and the way back appears in the title bar",
+      "file": "02-open-in-place.png"
+    },
+    {
+      "no": 3,
+      "name": "back-to-source",
+      "shows": "Back to the source, in the same tab",
+      "file": "03-back-to-source.png"
+    },
+    {
+      "no": 4,
+      "name": "open-to-the-side",
+      "shows": "The other button keeps source and diagram side by side",
+      "file": "04-open-to-the-side.png"
+    },
+    {
+      "no": 5,
+      "name": "edit-one-line",
+      "shows": "One line typed: \"alive\" appears in the diagram beside it",
+      "file": "05-edit-one-line.png"
+    }
+  ]
+}

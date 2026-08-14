@@ -1,0 +1,32 @@
+{
+  "id": "md-live-refresh",
+  "title": "Markdown: ipmt fence highlighting + live SVG refresh in the preview",
+  "order": 30,
+  "blurb": "The same, inside a fenced `ipmt` block in ordinary Markdown.",
+  "steps": [
+    {
+      "no": 1,
+      "name": "open-preview",
+      "shows": "The fence coloured in both panes, with the diagram from disk below it",
+      "file": "01-open-preview.png"
+    },
+    {
+      "no": 2,
+      "name": "add-21st-century",
+      "shows": "A line typed into the fence appears in the preview, the file still unsaved",
+      "file": "02-add-21st-century.png"
+    },
+    {
+      "no": 3,
+      "name": "add-humans-ais",
+      "shows": "humans and AIs join it, still without a save",
+      "file": "03-add-humans-ais.png"
+    },
+    {
+      "no": 4,
+      "name": "add-alive",
+      "shows": "humans expresses \"alive\" — the whole edit rendered, nothing written to disk",
+      "file": "04-add-alive.png"
+    }
+  ]
+}

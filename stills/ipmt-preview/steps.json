@@ -1,0 +1,44 @@
+{
+  "id": "ipmt-preview",
+  "title": ".ipmt preview to the side: live re-render while typing, pan + zoom",
+  "order": 20,
+  "blurb": "A `.ipmt` file is a graph: the source *is* the diagram, and it re-renders as you type.",
+  "steps": [
+    {
+      "no": 1,
+      "name": "open-preview",
+      "shows": "The preview opens beside the source, showing the whole graph",
+      "file": "01-open-preview.png"
+    },
+    {
+      "no": 2,
+      "name": "add-21st-century",
+      "shows": "A typed line adds \"Life in 21st century\" as part of Life — rendered without a save",
+      "file": "02-add-21st-century.png"
+    },
+    {
+      "no": 3,
+      "name": "add-earth",
+      "shows": "Earth joins, expressing the concept \"planet\" and feeding the 21st century",
+      "file": "03-add-earth.png"
+    },
+    {
+      "no": 4,
+      "name": "add-humans-ais",
+      "shows": "humans and AIs join the 21st century, and humans expresses \"alive\"",
+      "file": "04-add-humans-ais.png"
+    },
+    {
+      "no": 5,
+      "name": "remove-implied-edge",
+      "shows": "The redundant edge is gone, and humans still reaches Life through the 21st century",
+      "file": "05-remove-implied-edge.png"
+    },
+    {
+      "no": 6,
+      "name": "zoom-in",
+      "shows": "Wheel zoom to 170%: the nodes stay sharp, because the SVG is resized rather than scaled",
+      "file": "06-zoom-in.png"
+    }
+  ]
+}

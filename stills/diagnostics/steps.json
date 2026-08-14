@@ -1,0 +1,32 @@
+{
+  "id": "diagnostics",
+  "title": "Invalid ipmt: preview banner, squiggle and Problems entry — then the fix",
+  "order": 70,
+  "blurb": "What a mistake looks like, in the preview, the editor and the Problems panel.",
+  "steps": [
+    {
+      "no": 1,
+      "name": "open-preview",
+      "shows": "A valid graph, rendered beside its source",
+      "file": "01-open-preview.png"
+    },
+    {
+      "no": 2,
+      "name": "type-invalid-line",
+      "shows": "An invalid Near-to: red banner over the last good diagram, squiggle on the line, one error in the status bar",
+      "file": "02-type-invalid-line.png"
+    },
+    {
+      "no": 3,
+      "name": "open-problems",
+      "shows": "The Problems panel carries the same message, attributed to ipm-rpc with its line and column",
+      "file": "03-open-problems.png"
+    },
+    {
+      "no": 4,
+      "name": "fix-the-line",
+      "shows": "Corrected to a plain leads-to: banner gone, no problems, and \"alive\" in the diagram",
+      "file": "04-fix-the-line.png"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "new-doc",
+  "title": "New Markdown file: split preview from the start, typed live, saved at the end",
+  "order": 40,
+  "blurb": "Writing a document from an empty file, diagram and all.",
+  "steps": [
+    {
+      "no": 1,
+      "name": "open-preview",
+      "shows": "An empty Markdown file with its preview already beside it",
+      "file": "01-open-preview.png"
+    },
+    {
+      "no": 2,
+      "name": "type-prose",
+      "shows": "A heading and a sentence of ordinary Markdown",
+      "file": "02-type-prose.png"
+    },
+    {
+      "no": 3,
+      "name": "type-fence",
+      "shows": "An ipmt fence opened, given the model's opening spine, and closed straight away",
+      "file": "03-type-fence.png"
+    },
+    {
+      "no": 4,
+      "name": "first-save",
+      "shows": "The save renders the SVG and links it under the fence — the diagram appears",
+      "file": "04-first-save.png"
+    },
+    {
+      "no": 5,
+      "name": "grow-block",
+      "shows": "Three more lines grown inside the block, each re-rendering the preview unsaved",
+      "file": "05-grow-block.png"
+    },
+    {
+      "no": 6,
+      "name": "final-save",
+      "shows": "The save brings the SVG on disk up to date with the fence",
+      "file": "06-final-save.png"
+    }
+  ]
+}

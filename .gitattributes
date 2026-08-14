@@ -1,0 +1,6 @@
+# Rendered assets: binary, and not worth diffing or exporting.
+*.png binary
+*.gif binary
+*.mp4 binary
+video/ export-ignore
+stills/ export-ignore

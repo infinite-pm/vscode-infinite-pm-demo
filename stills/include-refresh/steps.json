@@ -1,0 +1,26 @@
+{
+  "id": "include-refresh",
+  "title": "Include: a page that renders as the diagram alone, refreshed from its .ipmt",
+  "order": 60,
+  "blurb": "A page that renders as the diagram alone, kept in sync with the `.ipmt` it includes.",
+  "steps": [
+    {
+      "no": 1,
+      "name": "open-preview",
+      "shows": "The page renders as the diagram alone: the Markdown carries an include line, not ipmt source",
+      "file": "01-open-preview.png"
+    },
+    {
+      "no": 2,
+      "name": "open-ipmt",
+      "shows": "The graph's own .ipmt file, opened beside the rendered page",
+      "file": "02-open-ipmt.png"
+    },
+    {
+      "no": 3,
+      "name": "edit-and-save",
+      "shows": "Saving the .ipmt re-embeds the page: 42 arrives in the diagram, still with no source in the render",
+      "file": "03-edit-and-save.png"
+    }
+  ]
+}
