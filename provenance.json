@@ -1,17 +1,17 @@
 {
-  "renderedAt": "2026-08-14T13:18:01Z",
+  "renderedAt": "2026-11-10T16:39:20Z",
   "extension": {
     "name": "vscode-infinite-pm",
-    "version": "0.4.3",
+    "version": "0.6.0",
     "publisher": "infinite-pm",
     "repo": {
       "name": "vscode-infinite-pm",
       "remote": "https://github.com/infinite-pm/vscode-infinite-pm",
       "available": true,
-      "commit": "ea03f060e15e400e812c3975bf952d92ed309b29",
-      "short": "ea03f06",
-      "subject": "readme: refresh the demo recordings (assets-dist)",
-      "committed": "2026-08-14T14:55:27+02:00",
+      "commit": "b7ce8783a5fe983e5f9b359ca3dbb5c0dd96c99d",
+      "short": "b7ce878",
+      "subject": "Release 0.6.0: public notes for the event default, the server pinned to ipm-tools v0.6.0",
+      "committed": "2026-11-10T17:33:47+01:00",
       "branch": "main",
       "dirty": false,
       "dirtyFiles": 0
@@ -19,10 +19,10 @@
     "vsix": {
       "available": true,
       "name": "ext.vsix",
-      "bytes": 3048362,
-      "sha256": "1c0ce5fe61e481b76e12a818449339a1a7388510cfd0ccdbc3c77d63ded805fe",
-      "builtAt": "2026-08-14T13:18:00Z",
-      "newestSourceAt": "2026-08-14T11:03:33Z",
+      "bytes": 5833392,
+      "sha256": "190d0f51b1f80436790fc898b1ead4a64e8a3a2e63ca774a7a34f7eed152c378",
+      "builtAt": "2026-11-10T16:39:19Z",
+      "newestSourceAt": "2026-11-10T16:33:47Z",
       "buildIsCurrent": true
     }
   },
@@ -30,10 +30,10 @@
     "name": "ipm-tools",
     "remote": "https://github.com/infinite-pm/ipm-tools",
     "available": true,
-    "commit": "c8e88eb8e6094b5fcdd293c0b12d77802f183dde",
-    "short": "c8e88eb",
-    "subject": "test: assert the diagram, not that it is an SVG",
-    "committed": "2026-08-14T12:38:32+02:00",
+    "commit": "ffc91df36d1cbaa9451bad330f40cb31733de857",
+    "short": "ffc91df",
+    "subject": "palette: the diagram's colours are listed in palette.json, and a test keeps the renderer equal to it",
+    "committed": "2026-11-10T17:33:13+01:00",
     "branch": "main",
     "dirty": false,
     "dirtyFiles": 0
@@ -41,28 +41,29 @@
   "examples": {
     "name": "ipm-drawio",
     "available": true,
-    "commit": "f7572915096e3e9e7957b55f411884a246c0f65d",
-    "short": "f7572915",
-    "subject": "wip: note the e2e flake found on re-run, and its fix",
-    "committed": "2026-08-14T13:38:39+02:00",
-    "branch": "extract-continue",
+    "commit": "13a88f138307f8938c053b1ee663fe860d41f713",
+    "short": "13a88f13",
+    "subject": "figure generators read fgLight, the palette's one value for white",
+    "committed": "2026-11-10T14:24:16+01:00",
+    "branch": "main",
     "dirty": false,
     "dirtyFiles": 0
   },
   "harness": {
     "name": "vscode-infinite-pm-dev",
+    "remote": "https://github.com/infinite-pm/vscode-infinite-pm-dev",
     "available": true,
-    "commit": "2d0055ad24e14203889484854ffb70e6b40f597b",
-    "short": "2d0055a",
-    "subject": "demo: end ipmt-preview by deleting the edge the graph implies",
-    "committed": "2026-08-14T15:17:51+02:00",
+    "commit": "cbcd34034819048edffffbedd25cdbcfc346c5a4",
+    "short": "cbcd340",
+    "subject": "demo/states: ipmt-preview state corpus after the event default (generated)",
+    "committed": "2026-11-10T12:30:34+01:00",
     "branch": "main",
     "dirty": false,
     "dirtyFiles": 0
   },
-  "vscode": "1.133.0",
+  "vscode": "1.143.1",
   "ipmRpc": {
-    "version": "ipm-rpc v0.4.2-0.20260813084034-46d97abb9c2f",
+    "version": "ipm-rpc v0.4.3-0.20261110163313-ffc91df36d1c",
     "source": "bundled in the vsix"
   },
   "scenes": [

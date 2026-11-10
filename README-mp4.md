@@ -83,16 +83,16 @@ What a mistake looks like, in the preview, the editor and the Problems panel.
 
 | repository | commit | subject | state |
 | --- | --- | --- | --- |
-| extension | `ea03f06` | readme: refresh the demo recordings (assets-dist) | clean |
-| ipm-tools | `c8e88eb` | test: assert the diagram, not that it is an SVG | clean |
-| examples (ipm-drawio) | `f7572915` | wip: note the e2e flake found on re-run, and its fix | clean |
-| harness (this repo) | `2d0055a` | demo: end ipmt-preview by deleting the edge the graph implies | clean |
+| extension | `b7ce878` | Release 0.6.0: public notes for the event default, the server pinned to ipm-tools v0.6.0 | clean |
+| ipm-tools | `ffc91df` | palette: the diagram's colours are listed in palette.json, and a test keeps the renderer equal to it | clean |
+| examples (ipm-drawio) | `13a88f13` | figure generators read fgLight, the palette's one value for white | clean |
+| harness (this repo) | `cbcd340` | demo/states: ipmt-preview state corpus after the event default (generated) | clean |
 
-- extension `vscode-infinite-pm` v0.4.3
-- vsix sha256 `1c0ce5fe61e481b7…`
-- VS Code 1.133.0
-- ipm-rpc ipm-rpc v0.4.2-0.20260813084034-46d97abb9c2f (bundled in the vsix)
-- rendered 2026-08-14T13:18:01Z
+- extension `vscode-infinite-pm` v0.6.0
+- vsix sha256 `190d0f51b1f80436…`
+- VS Code 1.143.1
+- ipm-rpc ipm-rpc v0.4.3-0.20261110163313-ffc91df36d1c (bundled in the vsix)
+- rendered 2026-11-10T16:39:20Z
 
 Full detail: [`provenance.json`](provenance.json).
 
